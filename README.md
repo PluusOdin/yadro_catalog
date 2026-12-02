@@ -13,7 +13,7 @@ YADRO_CATALOGS=https://github.com/PluusOdin/yadro_catalog/raw/main/catalog.json
 После перезапуска — «Настройка → Приложения → Каталог» в `/config_core` или на сервере:
 
 ```bash
-docker compose run --rm core node src/apps/install-app-cli.ts каталог:kassa
+docker compose run --rm core node src/apps/install-app-cli.ts каталог:kassademo
 ```
 
 ## Добавить версию

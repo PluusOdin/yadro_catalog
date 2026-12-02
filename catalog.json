@@ -3,17 +3,17 @@
   "title": "Приложения команды «Ядра»",
   "apps": [
     {
-      "code": "kassa",
-      "name": "Касса",
+      "code": "kassademo",
+      "name": "Касса (демо)",
       "kind": "app",
       "publisher": "наша команда",
-      "description": "Касса дня: экран с китом шаблона интерфейса, внутренний путь в адресной строке, открытие сделки.",
+      "description": "Демонстрационное приложение — не стандарт «Касса»: экран с китом шаблона интерфейса, внутренний путь в адресной строке, открытие сделки.",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "2.0.0",
           "core": "0.12.0",
-          "url": "https://github.com/PluusOdin/yadro_app_kassa/releases/download/v1.0.0/kassa-1.0.0.yadro",
-          "sha256": "4765ebd3ca196621a959bb2c0773f6b14a5a0925c39b2cb49d963b06f10040a6",
+          "url": "https://github.com/PluusOdin/yadro_app_kassa/releases/download/v2.0.0/kassademo-2.0.0.yadro",
+          "sha256": "bc05f91d190fb1295ed37b32dcd24545dd0a1ffb87fe7d027a33cc4e464ce75b",
           "published": "2026-12-02"
         }
       ]
