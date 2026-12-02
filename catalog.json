@@ -1,0 +1,38 @@
+{
+  "catalog": 1,
+  "title": "Приложения команды «Ядра»",
+  "apps": [
+    {
+      "code": "kassa",
+      "name": "Касса",
+      "kind": "app",
+      "publisher": "наша команда",
+      "description": "Касса дня: экран с китом шаблона интерфейса, внутренний путь в адресной строке, открытие сделки.",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "core": "0.12.0",
+          "url": "https://github.com/PluusOdin/yadro_app_kassa/releases/download/v1.0.0/kassa-1.0.0.yadro",
+          "sha256": "4765ebd3ca196621a959bb2c0773f6b14a5a0925c39b2cb49d963b06f10040a6",
+          "published": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "code": "romashka",
+      "name": "Ромашка",
+      "kind": "shell",
+      "publisher": "наша команда",
+      "description": "Шаблон интерфейса: меню из приложений установки, экраны во вложенных рамках, свой кит — розовый акцент, светлая и тёмная тема.",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "core": "0.12.0",
+          "url": "https://github.com/PluusOdin/yadro_ui_template_romashka/releases/download/v1.0.0/romashka-1.0.0.yadro",
+          "sha256": "8cb053d267e4db9545a4db8f8bbf0de9234c6c2f3bef2ff2a609e3f35ed708a5",
+          "published": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}
