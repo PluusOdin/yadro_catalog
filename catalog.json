@@ -33,6 +33,22 @@
           "published": "2026-12-02"
         }
       ]
+    },
+    {
+      "code": "main",
+      "name": "Плюс один",
+      "kind": "shell",
+      "publisher": "наша команда",
+      "description": "Шаблон интерфейса по умолчанию: главная, меню объектов группами, списки, канбан, карточки, уведомления, экраны приложений; светлая и тёмная тема.",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "core": "0.12.0",
+          "url": "https://github.com/PluusOdin/yadro_ui_template_main/releases/download/v1.0.0/main-1.0.0.yadro",
+          "sha256": "9e73019e3407551dde8272750a5b26ab96a9fa53fc2bd25ec7bfb832dd73f48e",
+          "published": "2026-12-02"
+        }
+      ]
     }
   ]
 }
