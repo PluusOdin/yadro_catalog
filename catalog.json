@@ -39,7 +39,7 @@
       "name": "Плюс один",
       "kind": "shell",
       "publisher": "наша команда",
-      "description": "Шаблон интерфейса по умолчанию: главная, меню объектов группами, списки, канбан, карточки, уведомления, экраны приложений; светлая и тёмная тема.",
+      "description": "Шаблон интерфейса по умолчанию: «Меню | Чаты», разделы установленных приложений, списки, канбан и карточки записей на Ките 2; светлая и тёмная тема.",
       "versions": [
         {
           "version": "1.0.0",
@@ -54,6 +54,13 @@
           "url": "https://github.com/PluusOdin/yadro_ui_template_main/releases/download/v1.0.1/main-1.0.1.yadro",
           "sha256": "0746af88009aaa3d368fadc7ff6a68519807619980ba47e3c103b5263cbc0334",
           "published": "2026-12-13"
+        },
+        {
+          "version": "2.3.9",
+          "core": "0.35.0",
+          "url": "https://github.com/PluusOdin/yadro_ui_template_main/releases/download/v2.3.9/main-2.3.9.yadro",
+          "sha256": "97e00db768ad55e36388cc10523502b174b05d3979d631a604c8b5bde9e856ac",
+          "published": "2026-12-17"
         }
       ]
     }
